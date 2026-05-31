@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Background + text colors are owned by Tailwind via index.html / App.jsx
+     so both themes can switch without a flash. */
+}
+
+/* Hide focus rings except for keyboard nav */
+button:focus { outline: none; }
+button:focus-visible { outline: 2px solid #06b6d4; outline-offset: 2px; }
+
+/* Smooth theme transitions on color-affecting properties only */
+*, *::before, *::after {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
